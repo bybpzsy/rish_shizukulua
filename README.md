@@ -1,0 +1,2 @@
+# rish_shizukulua
+最简单的andlua调用rish_shizuku例子
